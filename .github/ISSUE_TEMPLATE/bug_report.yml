@@ -1,0 +1,35 @@
+name: Bug Report
+description: Report a bug, regression, or unexpected behavior in SEO Control Center.
+title: "[Bug]: "
+labels: ["type: bug", "status: needs-triage"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: A clear and concise description of the bug.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to '...'
+        2. Click on '...'
+        3. Observe error '...'
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: SEOcc Version & Environment
+      placeholder: "e.g., v2.3.1, PHP 8.5, MariaDB 10.11, Chrome"
+    validations:
+      required: false

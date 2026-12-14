@@ -1,0 +1,42 @@
+name: Feature Request
+description: Propose a new SEO, SaaS, AI, or MCP capability.
+title: "[Feature]: "
+labels: ["type: feature", "status: needs-triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / Goal
+      description: What SEO or workflow problem does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe the desired behavior, UI, or API contract.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Primary Area
+      options:
+        - UI / UX
+        - SEO Core (GSC / Bing / GA4)
+        - Rankings & Demand
+        - Site Audit & Technical SEO
+        - AI Assistant / MCP 2.0
+        - SaaS / Billing & Credits
+        - Security / Tenant Isolation
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      placeholder: |
+        - [ ] Criterion 1
+        - [ ] Criterion 2
+    validations:
+      required: false

@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security Vulnerability (Private Report)
+    url: https://github.com/seocontrolcenter/seo-control-center/security/advisories/new
+    about: Please report security issues privately rather than in a public issue.

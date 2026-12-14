@@ -1,0 +1,28 @@
+name: UI / UX Redesign Task
+description: Track a module or component migration to the SEOcc 3.0 design system.
+title: "[UI 3.0]: "
+labels: ["area: ui-ux", "type: feature"]
+body:
+  - type: input
+    id: module
+    attributes:
+      label: Target Page / Module
+      placeholder: "e.g., Project Overview, Site Audit, Performance"
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope & Reusable Primitives
+      description: Which views, CSS tokens, and `partials/ui/*` components are touched?
+    validations:
+      required: true
+  - type: checkboxes
+    id: gates
+    attributes:
+      label: Quality Gates
+      options:
+        - label: Modern Web Guidance (`legacy-scan` = 0 findings)
+        - label: Accessibility & Unslop (`detect.js` = 0 accessibility / looks-generated findings)
+        - label: Verified in Light & Dark modes across 375px / 768px / 1280px / 1920px
+        - label: Full keyboard navigation & visible `:focus-visible` rings
